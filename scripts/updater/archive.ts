@@ -132,37 +132,29 @@ export async function extractAndValidateArchive(
   const foldedPaths = new Set<string>();
   let entries = 0;
   let expandedBytes = 0;
-  let scanError: Error | undefined;
   await tar.list({
     file: archive,
-    onReadEntry(entry) {
-      if (scanError) return;
-      try {
-        entries += 1;
-        if (entries > MAX_ARCHIVE_ENTRIES) throw new Error('Archive contains too many entries.');
-        const safePath = safeArchivePath(entry.path);
-        const folded = safePath.normalize('NFC').toLocaleLowerCase('en-US');
-        if (archivePaths.has(safePath) || foldedPaths.has(folded)) {
-          throw new Error(`Archive contains a duplicate or colliding path: ${entry.path}`);
-        }
-        archivePaths.add(safePath);
-        foldedPaths.add(folded);
-        if (!['File', 'Directory'].includes(entry.type)) {
-          throw new Error(`Archive contains unsupported entry type ${entry.type}: ${entry.path}`);
-        }
-        if (entry.size > MAX_FILE_BYTES)
-          throw new Error(`Archive entry is too large: ${entry.path}`);
-        if (entry.type === 'File') archiveFiles.add(safePath);
-        expandedBytes += entry.size;
-        if (expandedBytes > MAX_EXTRACTED_BYTES)
-          throw new Error('Archive expands beyond safety limits.');
-      } catch (error) {
-        scanError = error instanceof Error ? error : new Error(String(error));
+    onEntry(entry) {
+      entries += 1;
+      if (entries > MAX_ARCHIVE_ENTRIES) throw new Error('Archive contains too many entries.');
+      const safePath = safeArchivePath(entry.path);
+      const folded = safePath.normalize('NFC').toLocaleLowerCase('en-US');
+      if (archivePaths.has(safePath) || foldedPaths.has(folded)) {
+        throw new Error(`Archive contains a duplicate or colliding path: ${entry.path}`);
       }
+      archivePaths.add(safePath);
+      foldedPaths.add(folded);
+      if (!['File', 'Directory'].includes(entry.type)) {
+        throw new Error(`Archive contains unsupported entry type ${entry.type}: ${entry.path}`);
+      }
+      if (entry.size > MAX_FILE_BYTES) throw new Error(`Archive entry is too large: ${entry.path}`);
+      if (entry.type === 'File') archiveFiles.add(safePath);
+      expandedBytes += entry.size;
+      if (expandedBytes > MAX_EXTRACTED_BYTES)
+        throw new Error('Archive expands beyond safety limits.');
     },
     strict: true,
   });
-  if (scanError) throw scanError;
   if (!archivePaths.has('manifest.json') || !archivePaths.has('payload')) {
     throw new Error('Archive is missing its manifest or payload root.');
   }

@@ -139,6 +139,7 @@ export async function createUpdateArtifact(arguments_ = process.argv.slice(2)): 
       portable: true,
       noMtime: true,
       prefix: '',
+      strict: true,
     },
     ['manifest.json', 'payload', ...manifestFiles.map((file) => `payload/${file.path}`)]
   );

@@ -8,6 +8,6 @@ allowBuilds:
 
 overrides:
   # Remove when the accessibility plugin supports minimatch 11 (GHSA-g3hv-75wg-m249).
-  'eslint-plugin-jsx-a11y-x@0.2.0>minimatch': 11.0.9
+  'eslint-plugin-jsx-a11y-x@0.2.0>minimatch': 11.0.10
   # Remove when Miniflare upgrades from ws 8.21.0 (GHSA-37g9-w4hg-h9qr).
   'miniflare>ws@8.21.0': 8.23.1

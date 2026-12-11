@@ -183,7 +183,7 @@ settings:
 
 overrides:
   eslint-plugin-jsx-a11y-x@0.2.0>minimatch: 11.0.12
-  miniflare>ws@8.21.0: 8.23.1
+  miniflare>ws@8.21.0: 8.23.2
 
 importers:
 

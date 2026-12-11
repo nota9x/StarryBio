@@ -306,7 +306,7 @@ importers:
         version: 4.3.5
       tar:
         specifier: ^8.0.0
-        version: 8.1.5
+        version: 8.1.7
       typescript:
         specifier: ~6.0.3
         version: 6.0.3
@@ -3700,8 +3700,8 @@ packages:
     resolution: {integrity: sha512-PLvwBVHOkT+I3o03s88ZTNf9xid1+7kS5qGKxIXUsC8iEfpmvRYCzptLiajDcpbS8tVmMUlAFQk9NdgF1UUQWA==}
     engines: {node: '>=6'}
 
-  tar@8.1.5:
-    resolution: {integrity: sha512-59kJNNa8gqGzB/R+qFijxZx6HY0ItDoEutkEG9BY00b4vbJ9F3QdP4jLg9LkP6sG0fPSBL9wVSCrEhFRHEbjaA==}
+  tar@8.1.7:
+    resolution: {integrity: sha512-3UV/00hTZUoslA2syKZQlFlQwxNwy40Qcy3YCKBV3dOCkhbseSsF3GtTRXoFAoJXFtfm7QrBM0nkfj0CQED+AQ==}
     engines: {node: '>=22'}
 
   tiny-inflate@1.0.3:
@@ -7405,7 +7405,7 @@ snapshots:
 
   tapable@2.3.6: {}
 
-  tar@8.1.5: {}
+  tar@8.1.7: {}
 
   tiny-inflate@1.0.3: {}
 

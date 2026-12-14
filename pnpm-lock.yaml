@@ -298,7 +298,7 @@ importers:
         version: 5.0.2(supports-color@10.2.2)
       simple-icons:
         specifier: ^16.38.1
-        version: 16.40.0
+        version: 16.41.0
       snappyjs:
         specifier: ^0.7.0
         version: 0.7.0
@@ -3702,8 +3702,8 @@ packages:
     resolution: {integrity: sha512-Q3cCANTpChbGf0PeBuQpwGE/jyko+Z0GWOj0Mr+u04lfTFbBVwukKgUDhd+mchuGLvIUg+yMokgFaBnj71V6rg==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  simple-icons@16.40.0:
-    resolution: {integrity: sha512-mR75mzXiX1woDbERaCYfDOn9/AuneWb0c4N+fLjqi5foLEz7HT4nYJfXZD1p8qwbFRVYvMAGHkc7ME4TnDCQyA==}
+  simple-icons@16.41.0:
+    resolution: {integrity: sha512-29nOUWjDlGmcPn2IOPbYRsvDDPnQgtI3WHv2Fm/BD4eVe8rtdf+h07v4rAEco0B/jx9H3vsFjPbKZzrbzs/xbQ==}
     engines: {node: '>=0.12.18'}
 
   sisteransi@2.0.1:
@@ -7505,7 +7505,7 @@ snapshots:
       - kerberos
       - supports-color
 
-  simple-icons@16.40.0: {}
+  simple-icons@16.41.0: {}
 
   sisteransi@2.0.1: {}
 

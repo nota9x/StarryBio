@@ -192,7 +192,7 @@ importers:
     dependencies:
       '@lucide/astro':
         specifier: ^1.81.0
-        version: 1.94.0(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+        version: 1.95.0(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@astrojs/check':
         specifier: ^0.9.12
@@ -1397,8 +1397,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lucide/astro@1.94.0':
-    resolution: {integrity: sha512-IxPpJb8+VLsVE4QSdopw4l7LEI33bswumRWDDArpnrJhfriVt86OsQSSU0Mv5qTBiNOt5rVGNgPHLM0K05PiUw==}
+  '@lucide/astro@1.95.0':
+    resolution: {integrity: sha512-1f0c1ahcePEulcEqw3N9zBJl3EuvhqF6sh+LgFhRbuqufy25iN28P2t9JAflg1mtNelmyURUpymj2Pw4Ujkz4A==}
     peerDependencies:
       astro: ^4 || ^5 || ^6 || ^7
 
@@ -5350,7 +5350,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lucide/astro@1.94.0(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
+  '@lucide/astro@1.95.0(astro@7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       astro: 7.5.3(@types/node@26.6.12)(@typescript-eslint/types@8.77.0)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
